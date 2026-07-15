@@ -71,7 +71,7 @@ Every request from the browser now goes through Burp before hitting the server.
 Fill in the form with whatever you want:
 
 - Email: `evil@oopssec.local`
-- Password: `password123`
+- Password: `<your-password>`
 
 Hit Sign up. Burp catches the request.
 
@@ -84,7 +84,7 @@ The original body:
 ```json
 {
   "email": "evil@oopssec.local",
-  "password": "password123"
+  "password": "<your-password>"
 }
 ```
 
@@ -93,7 +93,7 @@ Add the `role` field:
 ```json
 {
   "email": "evil@oopssec.local",
-  "password": "password123",
+  "password": "<your-password>",
   "role": "ADMIN"
 }
 ```
