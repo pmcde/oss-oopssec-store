@@ -84,7 +84,7 @@ A signature doesn't make a token secure if the secret behind it is garbage. Shor
 Save the token to a file:
 
 ```bash
-echo "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNta3I4eW4zNDAwMDF0b3A2NjJ6OXkzb20iLCJlbWFpbCI6ImFsaWNlQGV4YW1wbGUuY29tIiwicm9sZSI6IkNVU1RPTUVSIiwiaGludCI6IlRoZSBzZWNyZXQgaXMgbm90IHNvIHNlY3JldCIsImV4cCI6MTc2OTgwMDYzNH0.xYuUP20NgY6Pz9cktBEvS-_dczsDFKQQnhyHCvl7ckc" > jwt.txt
+echo "<YOUR_JWT_TOKEN_FROM_DEVTOOLS>" > jwt.txt
 ```
 
 Crack it with `hashcat`:
